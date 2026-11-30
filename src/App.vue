@@ -15,11 +15,18 @@ function closeImage() {
   lightboxImage.value = null
 }
 
+// The router owns the URL hash, so a plain #main link would leave the page
+const main = ref(null)
+
+function skipToMain() {
+  main.value.focus()
+}
+
 provide('openImage', openImage)
 </script>
 
 <template>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main" @click.prevent="skipToMain">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
       <RouterLink to="/" class="brand">
@@ -29,25 +36,17 @@ provide('openImage', openImage)
       <nav class="site-nav" aria-label="Main">
         <RouterLink to="/work/ikea" class="nav-link">IKEA</RouterLink>
         <RouterLink to="/work/design-platforms" class="nav-link">Design Platforms</RouterLink>
-        <RouterLink :to="{ path: '/', query: { s: 'about' } }" class="nav-link" active-class="" exact-active-class="">About</RouterLink>
       </nav>
     </div>
   </header>
 
-  <main id="main">
+  <main id="main" ref="main" tabindex="-1">
     <RouterView v-slot="{ Component, route }">
       <Transition name="page" mode="out-in">
         <component :is="Component" :key="route.fullPath" />
       </Transition>
     </RouterView>
   </main>
-
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <p class="footer-text">Brendan Davis, Miami University. Built for IMS 413, User Experience Research.</p>
-      <RouterLink to="/" class="footer-link">Back to all work</RouterLink>
-    </div>
-  </footer>
 
   <Lightbox :image="lightboxImage" @close="closeImage" />
 </template>
@@ -130,28 +129,12 @@ provide('openImage', openImage)
   background: var(--ink);
 }
 
-.site-footer {
-  margin-top: 120px;
-  border-top: 1px solid var(--line);
-  padding: 36px 0 48px;
+#main {
+  padding-bottom: 72px;
 }
 
-.footer-inner {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 12px;
-  color: var(--slate);
-  font-size: 0.95rem;
-}
-
-.footer-text {
-  margin: 0;
-}
-
-.footer-link {
-  color: var(--ink);
-  font-weight: 700;
+#main:focus {
+  outline: none;
 }
 
 .page-enter-active,

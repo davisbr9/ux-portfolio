@@ -36,11 +36,11 @@ defineProps({ blocks: { type: Array, required: true } })
 
     <div v-else-if="b.type === 'compare'" class="compare">
       <div class="compare-card compare-before">
-        <p class="compare-label">First draft</p>
+        <p class="compare-label">{{ b.beforeLabel }}</p>
         <p class="compare-text">{{ b.before }}</p>
       </div>
       <div class="compare-card compare-after">
-        <p class="compare-label">Rewritten</p>
+        <p class="compare-label">{{ b.afterLabel }}</p>
         <p class="compare-text">{{ b.after }}</p>
       </div>
     </div>
@@ -68,7 +68,7 @@ defineProps({ blocks: { type: Array, required: true } })
     </ul>
 
     <div v-else-if="b.type === 'codeExample'" class="code-example">
-      <p class="code-kind">A quick example</p>
+      <p class="code-kind">{{ b.label }}</p>
       <p class="code-quote">"{{ b.quote }}"</p>
       <div class="code-tags">
         <div class="code-tag">
@@ -83,6 +83,14 @@ defineProps({ blocks: { type: Array, required: true } })
         </div>
       </div>
     </div>
+
+    <ol v-else-if="b.type === 'recs'" class="recs">
+      <li v-for="r in b.items" :key="r.title" class="rec">
+        <h3 class="rec-title">{{ r.title }}</h3>
+        <p v-if="r.body" class="rec-text">{{ r.body }}</p>
+        <p v-if="r.ties" class="rec-ties">{{ r.ties }}</p>
+      </li>
+    </ol>
 
     <ul v-else-if="b.type === 'codes'" class="codes">
       <li v-for="c in b.items" :key="c" class="code">{{ c }}</li>
@@ -170,7 +178,35 @@ defineProps({ blocks: { type: Array, required: true } })
   box-shadow: 0 8px 16px -12px rgba(27, 42, 74, 0.5);
 }
 
-/* Research question rewrite */
+/* Recommendations */
+.recs {
+  list-style: none;
+  padding: 0;
+  margin: 24px 0;
+  border-top: 2px solid var(--ink);
+}
+
+.rec {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.rec-title {
+  font-size: 1.35rem;
+}
+
+.rec-text {
+  max-width: 58ch;
+  margin: 8px 0 0;
+}
+
+.rec-ties {
+  color: var(--slate);
+  font-size: 0.92rem;
+  margin: 6px 0 0;
+}
+
+/* Research questions */
 .compare {
   display: grid;
   gap: 14px;
@@ -186,12 +222,6 @@ defineProps({ blocks: { type: Array, required: true } })
   background: var(--white);
   border: 1px dashed var(--slate);
   color: var(--slate);
-}
-
-.compare-before .compare-text {
-  text-decoration: line-through;
-  text-decoration-color: var(--note-pink);
-  text-decoration-thickness: 2px;
 }
 
 .compare-after {
@@ -418,7 +448,7 @@ defineProps({ blocks: { type: Array, required: true } })
   }
 
   .finding {
-    grid-template-columns: 140px 1fr;
+    grid-template-columns: 170px 1fr;
   }
 
   .compare {

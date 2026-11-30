@@ -98,7 +98,7 @@ export default {
     'Buy furniture and home appliances',
   ],
   role:
-    'We were a group of six. I did my own expert reviews first, then helped write the test script and ran one of the six sessions. I also tried to keep the group moving and get people started on each piece.',
+    "I worked in a group of six and completed my own Nielsen and Forrester evaluations of IKEA's website. I also evaluated Walmart's website, helped develop our usability testing script, and moderated one of our six sessions. Throughout the project, I helped organize the group's work and get each assignment started.",
   steps: [
     {
       id: 'heuristics',
@@ -107,14 +107,15 @@ export default {
       blocks: [
         {
           type: 'p',
-          text: "First I went through the site on my own using Nielsen's 10 usability heuristics. These are basic rules that good websites follow, like showing people what's going on and not making them remember stuff. For each one, I wrote down a problem I found and how I'd fix it. Click through them below.",
+          text: "I started by reviewing IKEA's website on my own using Nielsen's 10 usability heuristics. These gave me a set of guidelines to evaluate how easy the site was to navigate and use. I looked for problems that could get in the way of the three user goals we had identified and came up with potential solutions for each one.",
         },
         { type: 'heuristics' },
         {
           type: 'p',
-          text: 'The hardest part was that one problem could fit under a few different rules. I learned to put each issue where it fit best instead of counting the same thing three times.',
+          text: 'One thing I struggled with was figuring out which heuristic a problem belonged under. Some issues, like having the same product category in multiple menus, could relate to more than one guideline. I tried to focus on the main issue rather than count it multiple times.',
         },
       ],
+      bridge: 'The heuristics showed me what was wrong. Next I wanted a score to see which user goal had the most problems.',
     },
     {
       id: 'scorecard',
@@ -128,9 +129,10 @@ export default {
         { type: 'forrester' },
         {
           type: 'p',
-          text: 'Buying furniture came out the weakest. The subcategories overlap a lot. Storage bins show up in three places, and smart lighting shows up in three more. In my notes I wrote that I would probably just use the search bar. That ended up mattering later.',
+          text: 'Buying furniture received my lowest score, largely because of how the menus were organized. There were several categories that appeared in multiple places, which made it difficult to know where to start. I noted that I would probably rely on the search bar instead. It was interesting to see some of our participants do the same thing later in testing.',
         },
       ],
+      bridge: 'Scoring IKEA by itself only told me so much, so I compared it to a competitor.',
     },
     {
       id: 'competitors',
@@ -139,7 +141,7 @@ export default {
       blocks: [
         {
           type: 'p',
-          text: "To see if IKEA's problems were normal, each of us reviewed a different competitor using the same questions. I took Walmart's home and furniture section because it goes after the same budget shopper in a totally different way. Walmart's site is plain and all about price, but finding things was easy. I gave its navigation a 10 out of 10. That gave me a good comparison for what easy actually looks like.",
+          text: "Each group member evaluated a different competitor using the same criteria so we could compare IKEA with other furniture retailers. I evaluated Walmart because it also serves customers looking for affordable furniture. I found Walmart's navigation much easier to use and gave it a 10 out of 10 in that category. Comparing the two websites helped me see how much the organization of a menu can affect the shopping experience.",
         },
         {
           type: 'image',
@@ -148,6 +150,7 @@ export default {
           caption: 'Our group review. Each of us rated a different competitor on the same five areas.',
         },
       ],
+      bridge: 'After reviewing the sites ourselves, we needed to see how real people would use IKEA.',
     },
     {
       id: 'script',
@@ -160,16 +163,21 @@ export default {
         },
         {
           type: 'p',
-          text: "The biggest choice we made was giving every task a real limit. Spend $1,000 on a studio apartment. Find a black couch that's on sale and fits a 96-inch space. Get a 24-inch dishwasher delivered in five days. Limits like that make people use filters and search the way they would in real life. We also never told anyone which menu or feature to use, so we could see where they'd go on their own.",
+          text: 'We wanted our tasks to be similar to situations someone might actually encounter when shopping for furniture. For example, we asked people to find a black couch on sale that fits a 96-inch space and a 24-inch dishwasher that could be delivered within five days. These requirements gave people a reason to use the different features on the site and helped us see where they ran into problems.',
+        },
+        {
+          type: 'p',
+          text: "The scenarios themselves didn't name a menu or feature, so we could see where people went on their own. We also never told participants whether they could or couldn't use the search bar, because we wanted to see if they preferred search or the navigation menu. After practicing the script, we changed some of the wording to make the tasks clearer and easier to understand.",
         },
         {
           type: 'image',
           src: 'ikea-script.jpg',
-          alt: 'First page of the IKEA user script with the introduction, first impression questions, and four scenarios',
+          alt: 'First page of the IKEA user script with the introduction, first impression questions, and the first two scenarios',
           caption: 'The first page of our script.',
           narrow: true,
         },
       ],
+      bridge: 'With the script ready, each of us ran a session.',
     },
     {
       id: 'sessions',
@@ -178,21 +186,22 @@ export default {
       blocks: [
         {
           type: 'p',
-          text: "Each of us ran one session. I practiced the think-aloud demo first, because talking through your own clicking feels weird until you've done it a few times. I also had to stop myself from helping. When someone pauses, you want to jump in, but the pause is the data.",
+          text: 'Each group member moderated one session. I practiced the think-aloud process beforehand so I felt more comfortable explaining it to my participant. One of the harder parts was knowing when to step in. I wanted to help when they got stuck, but I also wanted to see how they would work through the problem on their own.',
         },
         {
           type: 'p',
-          text: 'My participant found the 3D room planner in about 15 to 20 seconds with zero wrong turns, one of the fastest in the group.',
+          text: 'My participant found the empty room in the 3D planner within 15 to 20 seconds with zero wrong turns.',
         },
         {
           type: 'stats',
           items: [
-            { value: '15-20s', label: 'to find the 3D planner' },
+            { value: '15-20s', label: 'to find an empty room in the 3D planner' },
             { value: '0', label: 'wrong turns' },
-            { value: '0', label: 'hints needed' },
+            { value: '0', label: 'prompts needed' },
           ],
         },
       ],
+      bridge: 'Once all six sessions were done, we put everything in one place to look for patterns.',
     },
     {
       id: 'findings',
@@ -201,7 +210,7 @@ export default {
       blocks: [
         {
           type: 'p',
-          text: 'We tracked every task on a shared tally sheet: wrong turns, how many hints people needed, and anything they said. Then we looked for patterns across all six people and wrote each finding as "users feel X about Y because Z." That kept us focused on what people did, not just what they said.',
+          text: "After our sessions, we put everyone's results into a shared tally sheet so we could compare the number of wrong turns, prompts, and comments across participants. We looked for issues that came up in multiple sessions and used our observations and participant comments to explain each finding.",
         },
         {
           type: 'image',
@@ -215,18 +224,18 @@ export default {
             {
               stat: '3 of 6',
               title: 'The menus felt like too much',
-              body: 'Half our participants wanted to start with search right away. The couch task, where we nudged people toward the menu, had 5 wrong turns.',
+              body: "Half our participants wanted to start with search right away. In the couch task, there were 5 wrong turns. The wording in our findings presentation may have been misleading, but we never told participants whether they could or couldn't use the search bar.",
               quote: "I'm literally just gonna search couch cause this is all super overwhelming.",
             },
             {
-              stat: '4 ways',
+              stat: '4 starting points',
               title: 'Too many paths to the same place',
               body: 'People found the couch four different ways because the same categories show up all over the menus. This is the same overlap I flagged in my expert review.',
             },
             {
               stat: '5 of 6',
-              title: "People loved the 3D planner but wouldn't find it alone",
-              body: "Once they knew it existed, most people found it fast and liked it. But it isn't on the homepage or in the main menu, so a normal shopper would probably miss it.",
+              title: 'The 3D planner was useful but hard to discover',
+              body: "Five of our six participants were able to find the planner once they knew it existed, and they responded positively to it. Since it wasn't easy to spot from the homepage or main navigation, I think it would be worth testing whether shoppers can discover it without being told about it.",
               quote: 'The 3D planning tool was really cool, it was definitely one of the highlights of my experience.',
             },
           ],
@@ -240,6 +249,7 @@ export default {
           caption: 'Slides from our findings presentation.',
         },
       ],
+      bridge: 'Our think-aloud data only showed what people said and did, which got me thinking about what we were missing.',
     },
     {
       id: 'next',
@@ -248,19 +258,54 @@ export default {
       blocks: [
         {
           type: 'p',
-          text: "For my human behavior research piece, I looked at tools that measure what people don't say out loud.",
+          text: "For my human behavior research assignment, I looked at how biosensors could help us understand why people did what they did during our IKEA test, not just what they did. A think-aloud only tells us what someone says and does on the screen. People don't always say when they're confused, they often can't remember where they looked, and talking out loud can change how they act.",
         },
         {
           type: 'sensors',
           items: [
-            { icon: 'eye', name: 'Eye tracking', what: 'Shows where people look', use: 'Would show which of the 34 menu buttons people actually notice.' },
-            { icon: 'pulse', name: 'GSR', what: 'A skin sensor that picks up stress', use: 'Would show the moment the homepage starts feeling like too much.' },
-            { icon: 'face', name: 'Facial expressions', what: 'Catches confusion or frustration', use: "Would catch the frown people don't say out loud." },
+            {
+              icon: 'eye',
+              name: 'Eye tracking',
+              what: 'Shows where someone looks, for how long, and in what order.',
+              use: "On the homepage, I'd want to know if people's eyes went to the search bar and menu first or got pulled toward the banners. In the couch task, it would show if people looked at the filter panel and missed it, or never looked there at all.",
+            },
+            {
+              icon: 'pulse',
+              name: 'GSR',
+              what: 'Measures small changes in sweat that show stress or excitement.',
+              use: "It can tell us when someone reacted, but not what they felt. I'd focus on the homepage first impression, since people described it as too much.",
+            },
+            {
+              icon: 'face',
+              name: 'Facial expressions',
+              what: 'Reads expressions to help explain a reaction.',
+              use: 'Paired with GSR, it could help explain why someone reacted the way they did.',
+            },
           ],
         },
         {
           type: 'p',
-          text: 'Hearing someone say "this is overwhelming" is useful. A heat map showing exactly where their eyes got lost on the homepage would be even better, and it would back up our first finding with hard numbers.',
+          text: "The tool I'd most want to try is eye tracking. Three of our six participants said the homepage felt overwhelming, and our team felt the ads and pop-ups were distracting. Eye tracking would show whether people were looking at what we wanted them to look at. We could even write new scenarios around where we want people to look and score how often they get distracted.",
+        },
+      ],
+      bridge: "Putting it all together, here's what I'd suggest to IKEA.",
+    },
+    {
+      id: 'recommend',
+      title: "What I'd recommend",
+      method: 'Recommendations',
+      blocks: [
+        {
+          type: 'p',
+          text: "These are my suggestions based on our testing. We didn't build or test any of them.",
+        },
+        {
+          type: 'recs',
+          items: [
+            { title: 'Simplify the product categories', body: 'Cut down on categories that appear in multiple menus so people know where to start.', ties: 'Ties to findings 1 and 2' },
+            { title: 'Make the 3D planner easier to find', body: 'Put a link to it on the homepage or in the main menu.', ties: 'Ties to finding 3' },
+            { title: 'Test it again', body: 'Try a revised menu with new participants and compare wrong turns and prompts to our first round. This time, see if people can find the planner without being told it exists.' },
+          ],
         },
       ],
     },
@@ -268,19 +313,19 @@ export default {
   reflection: [
     {
       label: 'What worked',
-      text: 'Doing the expert reviews before the test. They gave us a list of things to watch for, and the users ran into most of them.',
+      text: 'I liked doing the expert reviews before we started testing. Going through the site myself gave me a better idea of what to look for when I was watching someone else use it. The issues we found with the menus ended up being useful during our testing.',
     },
     {
       label: 'What was hard',
-      text: "Our deals findings were weak. Hardly anyone struggled there, so we didn't have proof. We cut them instead of forcing them in.",
+      text: "It was harder to come up with findings for the deals section because we didn't see many people struggle with it. We decided to leave out those findings rather than make a recommendation we couldn't really support.",
     },
     {
       label: "What I'd change",
-      text: 'Mix up the order of the tasks for each person. One participant found the 3D planner during the first task, so the planner task was easy for them later.',
+      text: "If I were to do this again, I'd change the order of the tasks for different participants. One person had already found the 3D planner during an earlier task, so it was much easier for them to find it later. I would want to see how easily someone could find it without having seen it before.",
     },
     {
       label: "What I'm keeping",
-      text: 'Tasks with a real limit, like a budget or a size. They show way more than telling someone to just look around.',
+      text: 'I would keep using scenarios with specific budgets, dimensions, or delivery requirements. Giving people an actual goal made the tasks more realistic and gave us a better idea of how they would shop on their own.',
     },
   ],
 }

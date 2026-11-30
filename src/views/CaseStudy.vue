@@ -5,6 +5,7 @@ import ikea from '../data/ikea.js'
 import figma from '../data/figma.js'
 import StepBlocks from '../components/StepBlocks.vue'
 import StickyNotes from '../components/StickyNotes.vue'
+import ProcessStrip from '../components/ProcessStrip.vue'
 import Shot from '../components/Shot.vue'
 
 const props = defineProps({ slug: { type: String, required: true } })
@@ -72,7 +73,7 @@ onBeforeUnmount(function teardown() {
 <template>
   <article v-if="study" class="case">
     <header class="wrap case-head">
-      <RouterLink to="/" class="back-link">All work</RouterLink>
+      <RouterLink to="/" class="back-link">All projects</RouterLink>
       <h1 class="case-title">{{ study.title }}</h1>
       <p class="case-tagline">{{ study.tagline }}</p>
     </header>
@@ -98,6 +99,10 @@ onBeforeUnmount(function teardown() {
         </ul>
       </div>
     </section>
+
+    <div class="wrap">
+      <ProcessStrip :steps="study.steps" @jump="jumpTo" />
+    </div>
 
     <div class="wrap case-body">
       <nav class="rail" aria-label="Steps in this project">
@@ -134,6 +139,7 @@ onBeforeUnmount(function teardown() {
             </div>
           </div>
           <StepBlocks :blocks="s.blocks" />
+          <p v-if="s.bridge" class="step-bridge">{{ s.bridge }}</p>
         </section>
       </div>
     </div>
@@ -370,6 +376,13 @@ onBeforeUnmount(function teardown() {
 
 .step-title {
   font-size: clamp(1.7rem, 3.4vw, 2.3rem);
+}
+
+.step-bridge {
+  color: var(--slate);
+  font-size: 0.95rem;
+  max-width: var(--measure);
+  margin: 28px 0 0;
 }
 
 /* Next project */

@@ -8,11 +8,11 @@ export default {
   coverAlt: 'Whiteboard affinity map with pink and orange sticky notes grouped around the words Design Platforms',
   methods: ['In-depth interviews', 'Coding', 'Affinity mapping', 'Card sorting', 'Persona', 'Journey map'],
   goal: [
-    'Figma is a big deal in the design world, but most students bounce between Figma, Canva, and Google Slides. We wanted to understand how student designers really work, what slows them down, and what keeps them coming back to a tool.',
+    'Our group wanted to understand how students use design platforms such as Figma and Canva. We were interested in why they choose one platform over another, what they struggle with, and how their level of experience affects the way they use these tools.',
   ],
   userGoals: [],
   role:
-    'Same setup as IKEA, a group of six. I wrote my own interview guide, ran an interview, coded the data with the group, and helped build the persona and journey map.',
+    'I worked in a group of six and helped develop our research questions and interview guides. I moderated an interview, coded the responses, and worked with the group to identify common themes. I also helped develop our persona and customer journey map.',
   steps: [
     {
       id: 'questions',
@@ -21,14 +21,17 @@ export default {
       blocks: [
         {
           type: 'p',
-          text: 'My first research question was "What features in Figma do users care about the most?" The problem is that it\'s a question about the product, not the people. Our readings kept saying to focus on people\'s goals, habits, and frustrations.',
+          text: 'When I first started developing research questions, I was thinking mainly about which features people liked in Figma. As we worked through the assignment, I realized that asking broader questions about how people work would help us understand why they use certain features and what problems they are trying to solve.',
         },
         {
           type: 'compare',
+          beforeLabel: 'Where I started',
+          afterLabel: 'Where I ended up',
           before: 'What features in Figma do users care about the most, and why?',
-          after: 'What frustrations come up when students try to organize their thinking visually or share it with others?',
+          after: 'What frustrations or unmet needs come up when students try to organize their thinking visually or share it with others?',
         },
       ],
+      bridge: 'With better questions, I could write the interview guide.',
     },
     {
       id: 'guide',
@@ -37,20 +40,25 @@ export default {
       blocks: [
         {
           type: 'p',
-          text: 'I wrote six main questions that start easy and get deeper as they go. The first ones are simple, like "walk me through the last time you had to organize a bunch of ideas." The last ones ask what they would change.',
+          text: 'I organized my interview guide so that the easier questions came first. I wanted participants to feel comfortable talking about their experiences before asking them to go into more detail about their challenges with design platforms.',
         },
         {
           type: 'p',
-          text: 'I stayed away from leading questions like "what\'s most frustrating," because "tell me about a time" gets real stories instead of opinions. I also kept Figma\'s name out of the questions so nobody felt like they were being quizzed on a tool.',
+          text: 'I also tried to ask questions about specific experiences rather than suggest an answer. Asking someone to walk me through a recent project gave them more room to explain what worked well, what went wrong, and how they worked through it.',
         },
         {
           type: 'image',
           src: 'interview-guide.jpg',
-          alt: 'First page of the in-depth interview guide with two research questions and six interview questions',
+          alt: 'First page of the in-depth interview guide with two research questions and the first five interview questions',
           caption: 'My interview guide.',
           narrow: true,
         },
+        {
+          type: 'p',
+          text: 'I interviewed a senior ETBD student for around 30 minutes and used an AI recording tool to make a transcript I could code afterward. Some of the most useful information came from asking follow-up questions and giving the participant time to expand on their answers. It helped me realize that a good interview means being an active listener and knowing when to ask more, instead of strictly following a script.',
+        },
       ],
+      bridge: "Before coding our own interviews, we practiced on someone else's.",
     },
     {
       id: 'practice',
@@ -63,15 +71,17 @@ export default {
         },
         {
           type: 'p',
-          text: 'This is where the difference between two kinds of codes finally clicked for me. Descriptive codes say what someone did. Interpretive codes say why they did it. You need both, or you end up with a list of facts and no insight.',
+          text: 'This exercise helped me understand the difference between descriptive and interpretive codes. A descriptive code summarizes what someone said or did. An interpretive code goes a step further and tries to explain what that might mean. I learned that the second type takes more judgment and needs to be supported by what the participant actually said.',
         },
         {
           type: 'codeExample',
-          quote: 'I check my bank app every morning before I get out of bed.',
-          descriptive: 'Checks bank app daily',
-          interpretive: 'Wants reassurance about money',
+          label: 'From my coding assignment',
+          quote: 'I used to be like a golden retriever, just walking up to everybody, like, wagging my tail. ... Now, I guess, I have to be a little bit more like a fox.',
+          descriptive: 'Used to share everything, now more guarded',
+          interpretive: 'Boundaries as protection',
         },
       ],
+      bridge: 'Then we coded our own interviews the same way.',
     },
     {
       id: 'coding',
@@ -94,7 +104,12 @@ export default {
             'File transfers slow workflows',
           ],
         },
+        {
+          type: 'p',
+          text: 'Coding the interviews helped us compare responses without having to reread every transcript. We could start to see where different participants had similar experiences, even if they described them differently.',
+        },
       ],
+      bridge: 'Once we had our codes, we moved them onto sticky notes to look for bigger patterns.',
     },
     {
       id: 'affinity',
@@ -113,9 +128,10 @@ export default {
         },
         {
           type: 'p',
-          text: 'When we drew arrows between the groups, a lot of them led back to that barrier. That told us most of the frustration starts before people even get good at the tool.',
+          text: 'Once we started connecting the different groups, we noticed that many of them related to how difficult it can be to learn a new design platform. Issues with tutorials, tools, and usability were connected, which helped us narrow our focus to the challenges people face as they become more comfortable with the platform.',
         },
       ],
+      bridge: 'The clusters on the wall came down to three main themes.',
     },
     {
       id: 'themes',
@@ -126,26 +142,27 @@ export default {
           type: 'themes',
           items: [
             {
-              title: 'Tools should grow with you',
-              body: 'Beginners want simple tools. Experienced designers want more control without extra steps.',
+              title: 'Different experience levels call for different tools',
+              body: 'Beginners tended to value simplicity, while more experienced users wanted access to more advanced features. I think a platform could do a better job of introducing those features as users become more comfortable with it.',
               quote: "When I was a freshman, I preferred the simpler platforms because I didn't really know what I was doing yet.",
               who: 'Senior, ETBD major',
             },
             {
-              title: 'People want quick help',
-              body: 'When they get stuck, people leave the app for Google, AI, or YouTube. They just want a fast answer.',
+              title: 'Users want help without interrupting their work',
+              body: 'Participants described using Google, YouTube, or AI when they got stuck. Having short, relevant instructions inside the platform could make it easier for them to find an answer and get back to their project.',
               quote: 'I just want the quick answer so I can get back and finish my assignment.',
               who: 'Interview participant',
             },
             {
-              title: 'Sharing has to be easy',
-              body: 'If sharing takes extra steps, people switch to a tool where it doesn\'t.',
+              title: 'Sharing can influence which platform people choose',
+              body: 'Some participants preferred tools that made it easy to share their work with others. Reducing the steps needed to share a file or collaborate could make it easier for groups to work together in the same platform.',
               quote: "That's honestly why we all go to Canva, because you just hit share, copy the link, drop it in the group text.",
               who: 'Interview participant',
             },
           ],
         },
       ],
+      bridge: 'Separate from this project, we also did a card sort in class.',
     },
     {
       id: 'cardsort',
@@ -154,19 +171,40 @@ export default {
       blocks: [
         {
           type: 'p',
-          text: 'We also did a card sort, where you group a stack of cards into categories that make sense. We organized ours by timeline and by how related the cards were to each other.',
+          text: "The card sort was a separate class exercise and wasn't part of our Figma project. First we moderated and observed another group as they completed a card sort. Then we did one ourselves. Our cards covered items and topics related to childcare, and the goal was to organize them into categories that made sense. It was interesting to see how different people approached organizing the same information.",
         },
         {
           type: 'p',
-          text: "We tried to keep each group to 6 or 7 cards at most. Once a category gets bigger than that, it stops being useful, because people can't scan it quickly.",
+          text: 'For our own sort, we chose to organize the cards by timeline and by how related they were to each other. We also tried to keep each group to 6 or 7 cards.',
         },
         {
-          type: 'image',
-          src: 'card-sort.jpg',
-          alt: 'Our card sort with cards grouped into categories',
-          caption: 'Our card sort.',
+          type: 'pair',
+          items: [
+            {
+              src: 'card-sort-3.jpg',
+              alt: 'Train travel cards on a table in three columns under yellow sticky notes labeled Info, Route Planning, and Storage, with cards like Strike notices, Route maps, and Luggage lockers',
+              label: 'Info, Route Planning, Storage',
+            },
+            {
+              src: 'card-sort-2.jpg',
+              alt: 'Train travel cards in two columns under yellow sticky notes labeled Customer Support and Booking, with cards like Loyalty program points, Reserve a seat, and Night trains and sleeper',
+              label: 'Customer Support, Booking',
+            },
+            {
+              src: 'card-sort-4.jpg',
+              alt: 'Train travel cards on the dark edge of a table under a yellow sticky note labeled Pricing, including Cheapest-fare calendar and Group and family fares, with the Customer Support column beside it',
+              label: 'Pricing',
+            },
+            {
+              src: 'card-sort-1.jpg',
+              alt: 'Five train travel cards under a yellow sticky note labeled Perks: Traveling with pets, Food and bar-car options, Wheelchair and mobility assistance, Onboard Wi-Fi and power outlets, and Connections to airports',
+              label: 'Perks',
+            },
+          ],
+          caption: 'The train travel card sort I moderated. Another group sorted these cards.',
         },
       ],
+      bridge: 'Back on the Figma project, we used our interviews to build a persona.',
     },
     {
       id: 'persona',
@@ -175,7 +213,11 @@ export default {
       blocks: [
         {
           type: 'p',
-          text: 'We turned everything into a persona, which is a made-up person based on real research. It gives the team someone specific to design for. Ours is Katie Rittinger, a 24-year-old junior UX/UI designer in Charlotte who juggles 3 to 4 client projects in Figma.',
+          text: 'We developed a persona to help us apply our research to a specific type of user. Katie Rittinger represents an early-career UX/UI designer who needs to balance several projects and manage her time effectively. We used the challenges from our interviews to help shape her goals and frustrations.',
+        },
+        {
+          type: 'p',
+          text: 'Everyone we interviewed was college-aged, so we wanted our persona to be between 20 and 25. We made Katie a young professional who had recently graduated and entered the design industry, because that felt like a realistic person who would use Figma regularly. Her specific background and lifestyle are fictional details we came up with to bring her to life.',
         },
         {
           type: 'p',
@@ -189,7 +231,12 @@ export default {
           ],
           caption: 'Click either one to see it full size.',
         },
+        {
+          type: 'p',
+          text: 'This exercise helped me understand that a persona needs to have enough detail to guide design decisions. The most useful changes were the ones that helped us better explain what Katie struggles with and what she needs from a design platform.',
+        },
       ],
+      bridge: 'With Katie defined, we mapped out her experience from start to finish.',
     },
     {
       id: 'journey',
@@ -198,7 +245,7 @@ export default {
       blocks: [
         {
           type: 'p',
-          text: "Last, we mapped Katie's journey from wondering if there's a better tool to using advanced features every day. The low point wasn't at the start. It was onboarding, when she has to learn a lot under tight deadlines.",
+          text: "Last, we mapped Katie's journey from wondering if there's a better tool to using advanced features every day. The biggest drop was at onboarding, when she has to learn a lot under tight deadlines.",
         },
         {
           type: 'image',
@@ -208,7 +255,28 @@ export default {
         },
         {
           type: 'p',
-          text: 'That dip is where a design tool has the best shot at helping her, with short lessons and templates right inside the app. It lined up with our second theme about people wanting quick help.',
+          text: 'Looking at the journey map, I think the onboarding stage is one area where a design platform could make the biggest difference. A new user may have to learn the platform while also working on a project. Short tutorials or examples within the app could make that process easier, which also relates to what our participants said about wanting quick answers.',
+        },
+      ],
+      bridge: "Here's what I'd suggest based on all of this.",
+    },
+    {
+      id: 'recommend',
+      title: "What I'd recommend",
+      method: 'Recommendations',
+      blocks: [
+        {
+          type: 'p',
+          text: "These are suggestions based on our interviews. We didn't build or test any of them.",
+        },
+        {
+          type: 'recs',
+          items: [
+            { title: 'Help new users learn as they go', body: 'Short tips and examples inside the app, especially during onboarding.', ties: 'Ties to theme 2 and the journey map' },
+            { title: 'Grow with the user', body: 'Keep the basics simple for beginners and make advanced tools easy to find for experienced designers.', ties: 'Ties to theme 1' },
+            { title: 'Make sharing take fewer steps', ties: 'Ties to theme 3' },
+            { title: 'Test it', body: 'See whether quicker tutorials and simpler sharing actually help people finish their work faster.' },
+          ],
         },
       ],
     },
@@ -216,19 +284,19 @@ export default {
   reflection: [
     {
       label: 'What worked',
-      text: 'The affinity map. Seeing everything on one wall made the themes obvious in a way a spreadsheet never did.',
+      text: 'I really enjoyed the affinity mapping process. Once we put all of our codes on the wall, it was much easier to see how different interviews related to each other and narrow everything down into a few main themes.',
     },
     {
       label: 'What was hard',
-      text: "Starting with a research question about the product. If I hadn't caught it, every interview would have turned into a Figma feature review.",
+      text: 'One of the more challenging parts was coming up with good research questions. My first instinct was to ask about specific features in Figma. I had to think more about what people were trying to accomplish and what was getting in their way.',
     },
     {
       label: "What I'd change",
-      text: "Talk to a wider range of people. Most of ours were seniors, so we didn't hear much from true beginners.",
+      text: "I would recruit participants based on their experience with design platforms. Ours were mostly sophomores, juniors, and seniors, but being further along in school doesn't necessarily mean having more design experience. Talking to complete beginners and more advanced users would help us understand how their needs change as they get more comfortable with the software.",
     },
     {
       label: "What I'm keeping",
-      text: 'Getting outside feedback early. The other group caught details we were too close to notice.',
+      text: "I would continue getting feedback from other people before finalizing our work. When another group looked over our persona, they pointed out things that we hadn't considered. It was helpful to have someone look at it who hadn't been working on the project the whole time.",
     },
   ],
 }

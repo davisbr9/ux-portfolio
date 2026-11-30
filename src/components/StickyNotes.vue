@@ -141,13 +141,6 @@ onBeforeUnmount(function stopWatching() {
   }
 }
 
-@media (min-width: 1000px) {
-  .notes {
-    grid-template-columns: repeat(4, 1fr);
-    gap: 22px;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
   .note,
   .board:not(.board-stuck) .note {

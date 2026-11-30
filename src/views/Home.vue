@@ -1,35 +1,26 @@
 <script setup>
-import { nextTick, onMounted, watch } from 'vue'
-import { RouterLink, useRoute } from 'vue-router'
+import { RouterLink } from 'vue-router'
 import ikea from '../data/ikea.js'
 import figma from '../data/figma.js'
 import { img } from '../img.js'
 
-const route = useRoute()
 const projects = [ikea, figma]
-
-// The header's About link sends ?s=about so it works from any page
-async function scrollToSection() {
-  if (route.query.s !== 'about') return
-  await nextTick()
-  const about = document.getElementById('about')
-  if (about) about.scrollIntoView({ behavior: 'smooth', block: 'start' })
-}
-
-onMounted(scrollToSection)
-watch(function aboutQuery() {
-  return route.query.s
-}, scrollToSection)
 </script>
 
 <template>
   <div class="home">
     <section class="wrap hero">
-      <img :src="img('logo.jpg')" alt="Brendan Davis logo" class="hero-logo" width="120" height="120" />
-      <h1 class="hero-name">Brendan Davis</h1>
+      <div class="hero-top">
+        <h1 class="hero-name">Brendan Davis</h1>
+        <div class="hero-seal">
+          <div class="hero-seal-face">
+            <img :src="img('logo.jpg')" alt="Brendan Davis logo" class="hero-logo" width="200" height="200" />
+          </div>
+        </div>
+      </div>
       <p class="hero-intro">
-        I'm a finance major at Miami University who got into UX research this semester. I like figuring out why people
-        get stuck on a website and what would make it easier. Here are two projects from IMS 413 that show how I work.
+        Hi, my name is Brendan Davis. Welcome to my portfolio for IMS 413. Please click on either of the two links below
+        to see some of the cool projects and assignments I worked on through the semester. Enjoy!
       </p>
     </section>
 
@@ -44,25 +35,9 @@ watch(function aboutQuery() {
           <p class="project-tagline">{{ p.tagline }}</p>
           <p class="project-summary">{{ p.summary }}</p>
           <p class="project-methods">{{ p.methods.join(', ') }}</p>
-          <span class="project-cta">Read the case study</span>
+          <span class="project-cta">Walk through the project</span>
         </div>
       </RouterLink>
-    </section>
-
-    <section id="about" class="wrap about" aria-labelledby="about-heading">
-      <h2 id="about-heading" class="about-heading">About me</h2>
-      <div class="about-cols">
-        <p class="about-text">
-          I'm usually the one in a group who gets things started. I like breaking a big project into steps and getting
-          everyone moving on it. Finance taught me to look at the numbers. UX research taught me to look at the people
-          behind them.
-        </p>
-        <p class="about-text">
-          The semester started with a Norman analysis of my air fryer, my kitchen sink, and Home Depot's homepage. That
-          was the first time I noticed how much design decides whether something feels easy or annoying. Everything on
-          this site came after that.
-        </p>
-      </div>
     </section>
   </div>
 </template>
@@ -73,13 +48,32 @@ watch(function aboutQuery() {
   padding-bottom: clamp(48px, 8vw, 96px);
 }
 
-.hero-logo {
-  width: 96px;
-  height: 96px;
-  border-radius: 50%;
-  border: 1px solid var(--line);
-  margin-bottom: 28px;
+.hero-top {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: flex-start;
+  gap: 28px;
+}
+
+.hero-seal {
+  flex-shrink: 0;
   animation: rise 0.7s ease both;
+}
+
+.hero-seal-face {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+
+/* Trims the empty margin around the ring in the logo file */
+.hero-logo {
+  width: 100%;
+  height: 100%;
+  transform: scale(1.3);
+  transform-origin: 50% 49.2%;
 }
 
 .hero-name {
@@ -107,6 +101,36 @@ watch(function aboutQuery() {
   to {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+@keyframes seal-spin {
+  from {
+    transform: rotate(-8deg);
+  }
+  to {
+    transform: rotate(352deg);
+  }
+}
+
+@media (min-width: 760px) {
+  .hero-top {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+  }
+
+  .hero-seal-face {
+    width: clamp(180px, 16vw, 220px);
+    height: clamp(180px, 16vw, 220px);
+    transform: rotate(-8deg);
+  }
+}
+
+@media (min-width: 760px) and (prefers-reduced-motion: no-preference) {
+  .hero-seal-face:hover {
+    animation: seal-spin 14s linear infinite;
   }
 }
 
@@ -194,35 +218,11 @@ watch(function aboutQuery() {
   background: var(--slate);
 }
 
-/* About */
-.about {
-  padding-top: 112px;
-}
-
-.about-heading {
-  font-size: clamp(2rem, 5vw, 3rem);
-  margin-bottom: 24px;
-}
-
-.about-cols {
-  display: grid;
-  gap: 8px 48px;
-}
-
-.about-text {
-  font-size: 1.15rem;
-  max-width: 52ch;
-}
-
 @media (min-width: 860px) {
   .project {
     grid-template-columns: 1.25fr 1fr;
     gap: 40px;
     padding: 22px;
-  }
-
-  .about-cols {
-    grid-template-columns: 1fr 1fr;
   }
 }
 </style>

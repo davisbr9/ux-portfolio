@@ -34,4 +34,4 @@ The site uses hash routing (`#/work/ikea`), so refreshing a case study page neve
 
 ## Swapping an image
 
-Drop a new JPG into `public/images/` with the same file name. For example, replace `card-sort.jpg` with the real card sort photo.
+Drop a new JPG into `public/images/` with the same file name.
