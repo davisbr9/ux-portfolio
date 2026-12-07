@@ -178,7 +178,6 @@ export default {
           narrow: true,
         },
       ],
-      bridge: 'With the script ready, each of us ran a session.',
     },
     {
       id: 'sessions',
@@ -254,7 +253,7 @@ export default {
           caption: 'Slides from our findings presentation.',
         },
       ],
-      bridge: 'Our think-aloud data only showed what people said and did, which got me thinking about what we were missing.',
+      bridge: 'Our think-aloud data only showed what people said and did. That got me thinking about what we were missing.',
     },
     {
       id: 'next',

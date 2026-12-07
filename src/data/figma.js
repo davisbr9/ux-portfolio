@@ -3,7 +3,7 @@ export default {
   title: 'Design Platforms',
   tagline: 'Interviewing students about design tools to understand how they work and where they get stuck',
   summary:
-    'How do student designers actually use tools like Figma, and where do they get stuck? We interviewed them, sorted through what they said, and built a persona from it.',
+    'How do students use design tools like Figma, and where do they get stuck? We interviewed them, coded what they said, and pulled out three main themes.',
   cover: 'figma.jpg',
   coverAlt: 'The Figma logo, five colorful rounded shapes stacked into an F, next to the word Figma on a light gray background',
   methods: ['In-depth interviews', 'Coding', 'Affinity mapping', 'Persona', 'Journey map', 'Card sorting', 'Content strategy', 'Design persona'],
@@ -62,7 +62,6 @@ export default {
           text: 'I interviewed a senior ETBD student for around 30 minutes and used an AI recording tool to make a transcript I could code afterward. Some of the most useful information came from asking follow-up questions and giving the participant time to expand on their answers. It helped me realize that a good interview means being an active listener and knowing when to ask more, instead of strictly following a script.',
         },
       ],
-      bridge: "Before coding our own interviews, we practiced on someone else's.",
     },
     {
       id: 'practice',
@@ -71,7 +70,7 @@ export default {
       blocks: [
         {
           type: 'p',
-          text: 'Before coding our own interviews, we practiced on a Taylor Swift interview. Coding just means tagging what someone said with short labels so you can find patterns later.',
+          text: 'We practiced coding on a Taylor Swift interview before doing our own. Coding just means tagging what someone said with short labels so you can find patterns later.',
         },
         {
           type: 'p',
@@ -85,7 +84,6 @@ export default {
           interpretive: 'Boundaries as protection',
         },
       ],
-      bridge: 'Then we coded our own interviews the same way.',
     },
     {
       id: 'coding',
@@ -94,7 +92,7 @@ export default {
       blocks: [
         {
           type: 'p',
-          text: 'Then we coded our own transcripts the same way. A few codes kept showing up across different people:',
+          text: 'Next, we coded our own interview transcripts. A few codes kept showing up across different people:',
         },
         {
           type: 'codes',
@@ -132,7 +130,7 @@ export default {
         },
         {
           type: 'p',
-          text: 'Once we started connecting the different groups, we noticed that many of them related to how difficult it can be to learn a new design platform. Issues with tutorials, tools, and usability were connected, which helped us narrow our focus to the challenges people face as they become more comfortable with the platform.',
+          text: "Once we started connecting the different groups, we noticed that a lot of them came back to how hard it can be to learn a new design platform. Issues with tutorials, tools, and usability were all connected. That helped us focus on the problems people run into while they're still learning the platform.",
         },
       ],
       bridge: 'The clusters on the wall came down to three main themes.',
@@ -175,11 +173,11 @@ export default {
       blocks: [
         {
           type: 'p',
-          text: 'We developed a persona to help us apply our research to a specific type of user. Katie Rittinger represents an early-career UX/UI designer who needs to balance several projects and manage her time effectively. We used the challenges from our interviews to help shape her goals and frustrations.',
+          text: 'We developed a persona to help us apply our research to a specific type of user. Katie Rittinger is a made-up early-career UX/UI designer who juggles several projects and has to manage her time well. We used the challenges from our interviews to help shape her goals and frustrations.',
         },
         {
           type: 'p',
-          text: 'Everyone we interviewed was college-aged, so we wanted our persona to be between 20 and 25. We made Katie a young professional who had recently graduated and entered the design industry, because that felt like a realistic person who would use Figma regularly. Her specific background and lifestyle are fictional details we came up with to bring her to life.',
+          text: 'Everyone we interviewed was college-aged, so we wanted our persona to be between 20 and 25. We made Katie a young professional who had recently graduated and entered the design industry, because that felt like a realistic person who would use Figma regularly. Her background and lifestyle are details we made up so she would feel like a real person.',
         },
         {
           type: 'p',
@@ -216,7 +214,7 @@ export default {
         },
         {
           type: 'p',
-          text: 'Looking at the journey map, I think the onboarding stage is one area where a design platform could make the biggest difference. A new user may have to learn the platform while also working on a project. Short tutorials or examples within the app could make that process easier, which also relates to what our participants said about wanting quick answers.',
+          text: 'Looking at the journey map, I think the onboarding stage is one area where a design platform could make the biggest difference. A new user may have to learn the platform while also working on a project. Short tutorials or examples inside the app could make that easier. That also lines up with what our participants said about wanting quick answers.',
         },
       ],
     },
@@ -257,7 +255,11 @@ export default {
       blocks: [
         {
           type: 'p',
-          text: "The card sort was a separate class exercise and wasn't part of our Figma project. First we moderated and observed another group as they completed a card sort. Then we did one ourselves. Our cards covered items and topics related to childcare, and the goal was to organize them into categories that made sense. It was interesting to see how different people approached organizing the same information.",
+          text: "The card sort was a separate class exercise and wasn't part of our Figma project. First we moderated and watched another group sort cards about train travel. Then we did one ourselves with cards about childcare. The goal was to organize the cards into categories that made sense.",
+        },
+        {
+          type: 'p',
+          text: "Moderating taught me that there's no one right answer in a card sort. It was cool to step back and just listen to how other people talked it through. You can learn a lot from being on the outside and hearing someone's thought process.",
         },
         {
           type: 'p',
@@ -303,7 +305,7 @@ export default {
         },
         {
           type: 'p',
-          text: "Our group did UCLA's. It was a good introduction to how a school like UCLA shows its image on a website and speaks to the people reading it.",
+          text: "Our group did UCLA's. We looked for things that could easily be copied onto any other college's site, and for language that made it feel like UCLA. The pictures of UCLA's buildings and students made it feel like that specific school. In class, we compared it to Alabama's page, where the writing was a basic sentence any university could have used. Alabama's first picture was just a group of students, and nothing in it told you it was Alabama.",
         },
       ],
       bridge: 'After that, we went back to Figma for our last activity, a design persona.',
@@ -347,7 +349,7 @@ export default {
         },
         {
           type: 'p',
-          text: "To finish, we swapped design personas with the Kroger group. They reviewed our Figma persona and we reviewed theirs, giving feedback on whether the voice would make sense in real situations. Then we shared that feedback with each other. That's how we finished out the semester.",
+          text: "To finish, we swapped design personas with the Kroger group. They reviewed our Figma persona and we reviewed theirs, giving feedback on whether the voice would make sense in real situations. Then we shared that feedback with each other. We took their feedback into consideration and talked as a group about how we could change our persona to better fit the tone and sound more professional. That's how we finished out the semester.",
         },
       ],
     },
