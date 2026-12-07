@@ -82,8 +82,7 @@ export const forrester = [
 
 export default {
   slug: 'ikea',
-  title: 'IKEA.com',
-  tagline: 'Usability testing one of the biggest furniture sites out there',
+  title: 'Usability Testing IKEA.com',
   summary:
     'Can people actually find what they need on IKEA\'s website? I reviewed it myself, compared it to Walmart, and then watched real people try to use it.',
   cover: 'ikea.jpg',
@@ -161,7 +160,7 @@ export default {
       blocks: [
         {
           type: 'p',
-          text: "We wrote a script for a think-aloud test, where people say what they're thinking out loud while they click around.",
+          text: "We wrote the user script and the usability scenarios for a think-aloud test, where people say what they're thinking out loud while they click around.",
         },
         {
           type: 'p',
@@ -199,8 +198,8 @@ export default {
     },
     {
       id: 'findings',
-      title: 'Making sense of it',
-      method: 'Tally sheet and findings',
+      title: 'Findings',
+      method: 'Tally sheet',
       blocks: [
         {
           type: 'p',
@@ -210,7 +209,7 @@ export default {
           type: 'image',
           src: 'ikea-tally.jpg',
           alt: 'Tally spreadsheet for the 3D planner task showing wrong turns, prompts, and comments for each participant',
-          caption: 'Tally sheet for the 3D planner task. Participant names removed.',
+          caption: 'Tally sheet for the 3D planner task.',
         },
         {
           type: 'p',

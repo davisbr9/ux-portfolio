@@ -75,7 +75,7 @@ onBeforeUnmount(function teardown() {
     <header class="wrap case-head">
       <RouterLink to="/" class="back-link">All projects</RouterLink>
       <h1 class="case-title">{{ study.title }}</h1>
-      <p class="case-tagline">{{ study.tagline }}</p>
+      <p v-if="study.tagline" class="case-tagline">{{ study.tagline }}</p>
     </header>
 
     <div class="wrap">
@@ -156,7 +156,7 @@ onBeforeUnmount(function teardown() {
       <RouterLink :to="'/work/' + next.slug" class="next">
         <span class="next-label">Next project</span>
         <span class="next-title">{{ next.title }}</span>
-        <span class="next-tagline">{{ next.tagline }}</span>
+        <span v-if="next.tagline" class="next-tagline">{{ next.tagline }}</span>
       </RouterLink>
     </div>
   </article>

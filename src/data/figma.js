@@ -1,14 +1,14 @@
 export default {
   slug: 'design-platforms',
   title: 'Design Platforms',
-  tagline: 'Interviewing students about design tools and turning what we heard into a persona',
+  tagline: 'Interviewing students about design tools to understand how they work and where they get stuck',
   summary:
     'How do student designers actually use tools like Figma, and where do they get stuck? We interviewed them, sorted through what they said, and built a persona from it.',
   cover: 'figma.jpg',
   coverAlt: 'The Figma logo, five colorful rounded shapes stacked into an F, next to the word Figma on a light gray background',
   methods: ['In-depth interviews', 'Coding', 'Affinity mapping', 'Persona', 'Journey map', 'Card sorting', 'Content strategy', 'Design persona'],
   goal: [
-    'Our group wanted to understand how students use design platforms such as Figma and Canva. We were interested in why they choose one platform over another, what they struggle with, and how their level of experience affects the way they use these tools.',
+    'Our group was assigned Figma. We wanted to understand how students use it, what they struggle with, and how their level of experience affects the way they work. We also asked about their experiences with other design tools so we could relate what they said back to Figma. A lot of people brought up tools like Canva on their own.',
   ],
   userGoals: [],
   role:
@@ -245,7 +245,7 @@ export default {
             { src: 'theme2.jpg', label: 'Theme 2', alt: 'Evidence slide for theme 2, Guidance Helps Users Overcome Design Challenges, with a summary, five codes, two participant quotes, and its relevance to the redesign' },
             { src: 'theme3.jpg', label: 'Theme 3', alt: 'Evidence slide for theme 3, Seamless Collaboration and Sharing is the Key to Success, with a summary, four codes, two participant quotes, and its relevance to the redesign' },
           ],
-          caption: 'The evidence slides for our three themes, from the final presentation we gave as a group. Participant names removed.',
+          caption: 'The evidence slides for our three themes, from the final presentation we gave as a group.',
         },
       ],
       bridge: 'After our final presentation, we did a card sort in class.',
