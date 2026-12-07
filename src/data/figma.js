@@ -1,7 +1,6 @@
 export default {
   slug: 'design-platforms',
   title: 'Design Platforms',
-  tagline: 'Interviewing students about design tools to understand how they work and where they get stuck',
   summary:
     'How do students use design tools like Figma, and where do they get stuck? We interviewed them, coded what they said, and pulled out three main themes.',
   cover: 'figma.jpg',
