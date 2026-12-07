@@ -86,24 +86,26 @@ export default {
   tagline: 'Usability testing one of the biggest furniture sites out there',
   summary:
     'Can people actually find what they need on IKEA\'s website? I reviewed it myself, compared it to Walmart, and then watched real people try to use it.',
-  cover: 'ikea-homepage.jpg',
-  coverAlt: 'Annotated screenshot of the IKEA homepage showing its two navigation bars and large rotating banner',
+  cover: 'ikea.jpg',
+  coverAlt: 'The blue and yellow IKEA logo over a bright living room with a light blue sectional, white shelves, and a rattan chair',
   methods: ['Heuristic evaluation', 'Expert review', 'Competitive analysis', 'Think-aloud usability testing'],
   goal: [
-    "IKEA's website does a lot. It has room ideas, deals, a 3D room planner, and thousands of products. Our group wanted to find out where people get stuck when they try to use it.",
+    "The goal of this project was to design a usability study for a digital media redesign and to practice the most important UX research methods used in most interaction design projects. Our group was assigned IKEA's website.",
   ],
+  userGoalsIntro:
+    "Defining user goals was our first step. It helped us understand what someone would actually want to accomplish on IKEA's site, and every method after this was built around these three goals.",
   userGoals: [
     'Find design and style ideas for a home project',
     'Find deals and low prices',
     'Buy furniture and home appliances',
   ],
   role:
-    "I worked in a group of six and completed my own Nielsen and Forrester evaluations of IKEA's website. I also evaluated Walmart's website, helped develop our usability testing script, and moderated one of our six sessions. Throughout the project, I helped organize the group's work and get each assignment started.",
+    "I worked in a group of six and completed my own Nielsen and Forrester evaluations of IKEA's website. I also evaluated Walmart's website for our competitive analysis, helped develop our usability testing script, and moderated one of our six sessions. Throughout the project, I helped organize the group's work and get each assignment started.",
   steps: [
     {
       id: 'heuristics',
-      title: 'Checking it against the rules',
-      method: 'Heuristic evaluation',
+      title: 'Heuristic evaluation',
+      method: "Nielsen's 10 heuristics",
       blocks: [
         {
           type: 'p',
@@ -136,8 +138,8 @@ export default {
     },
     {
       id: 'competitors',
-      title: 'Looking at the competition',
-      method: 'Competitive analysis',
+      title: 'Competitive analysis',
+      method: 'Comparing IKEA to Walmart',
       blocks: [
         {
           type: 'p',
@@ -154,12 +156,12 @@ export default {
     },
     {
       id: 'script',
-      title: 'Writing the test',
+      title: 'Writing the script',
       method: 'Think-aloud script and scenarios',
       blocks: [
         {
           type: 'p',
-          text: "We wrote a script for a think-aloud test, where people say what they're thinking out loud while they click around. The intro was meant to take the pressure off. We told people we were testing the site, not them.",
+          text: "We wrote a script for a think-aloud test, where people say what they're thinking out loud while they click around.",
         },
         {
           type: 'p',
@@ -167,7 +169,7 @@ export default {
         },
         {
           type: 'p',
-          text: "The scenarios themselves didn't name a menu or feature, so we could see where people went on their own. We also never told participants whether they could or couldn't use the search bar, because we wanted to see if they preferred search or the navigation menu. After practicing the script, we changed some of the wording to make the tasks clearer and easier to understand.",
+          text: "We wrote our scenarios so they didn't give away the end goal or name a specific menu or feature. We wanted to see where people went on their own, so we could go back and compare what each person did. We also never told participants whether they could or couldn't use the search bar, because we wanted to see which way was easiest for them. After practicing the script in class, we got feedback from another group and changed the wording to make some of the tasks clearer for our real sessions.",
         },
         {
           type: 'image',
@@ -181,24 +183,16 @@ export default {
     },
     {
       id: 'sessions',
-      title: 'Running the sessions',
-      method: 'Moderating',
+      title: 'Moderating the sessions',
+      method: 'Think-aloud sessions',
       blocks: [
         {
           type: 'p',
-          text: 'Each group member moderated one session. I practiced the think-aloud process beforehand so I felt more comfortable explaining it to my participant. One of the harder parts was knowing when to step in. I wanted to help when they got stuck, but I also wanted to see how they would work through the problem on their own.',
+          text: 'We practiced moderating in class before running our real sessions. I practiced the think-aloud process so I felt more comfortable explaining it to my participant, and practicing made the conversation sound more natural instead of like I was reading straight from the script.',
         },
         {
           type: 'p',
-          text: 'My participant found the empty room in the 3D planner within 15 to 20 seconds with zero wrong turns.',
-        },
-        {
-          type: 'stats',
-          items: [
-            { value: '15-20s', label: 'to find an empty room in the 3D planner' },
-            { value: '0', label: 'wrong turns' },
-            { value: '0', label: 'prompts needed' },
-          ],
+          text: "Each group member then moderated one real session. Mine took about 15 minutes. One of the harder parts was knowing when to step in. I wanted to help when my participant got stuck, but I also wanted to see how they would work through the problem on their own. It showed me what it's like to take something we practiced in a classroom and do it with a real person.",
         },
       ],
       bridge: 'Once all six sessions were done, we put everything in one place to look for patterns.',
@@ -217,6 +211,18 @@ export default {
           src: 'ikea-tally.jpg',
           alt: 'Tally spreadsheet for the 3D planner task showing wrong turns, prompts, and comments for each participant',
           caption: 'Tally sheet for the 3D planner task. Participant names removed.',
+        },
+        {
+          type: 'p',
+          text: 'My participant found the empty room in the 3D planner within 15 to 20 seconds with zero wrong turns.',
+        },
+        {
+          type: 'stats',
+          items: [
+            { value: '15-20s', label: 'to find an empty room in the 3D planner' },
+            { value: '0', label: 'wrong turns' },
+            { value: '0', label: 'prompts needed' },
+          ],
         },
         {
           type: 'findings',
@@ -253,8 +259,8 @@ export default {
     },
     {
       id: 'next',
-      title: "What I'd add next",
-      method: 'Human behavior research',
+      title: 'Human behavior research',
+      method: 'Biosensors',
       blocks: [
         {
           type: 'p',
@@ -286,6 +292,12 @@ export default {
         {
           type: 'p',
           text: "The tool I'd most want to try is eye tracking. Three of our six participants said the homepage felt overwhelming, and our team felt the ads and pop-ups were distracting. Eye tracking would show whether people were looking at what we wanted them to look at. We could even write new scenarios around where we want people to look and score how often they get distracted.",
+        },
+        {
+          type: 'image',
+          src: 'ikea-homepage.jpg',
+          alt: 'Findings slide about initial impressions showing the IKEA homepage with notes on its 10 top buttons, a second navigation bar with 24 buttons, and large moving images, and saying 3 users found it overwhelming',
+          caption: 'Our initial impressions slide. Three participants felt the homepage was overwhelming.',
         },
       ],
       bridge: "Putting it all together, here's what I'd suggest to IKEA.",

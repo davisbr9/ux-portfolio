@@ -86,6 +86,10 @@ onBeforeUnmount(function teardown() {
       <div class="intro-main">
         <h2 id="goal-heading" class="intro-heading">The goal</h2>
         <p v-for="(para, i) in study.goal" :key="i" class="intro-text">{{ para }}</p>
+        <template v-if="study.userGoals.length">
+          <h3 class="intro-subheading">User Goals</h3>
+          <p v-if="study.userGoalsIntro" class="intro-text">{{ study.userGoalsIntro }}</p>
+        </template>
         <ol v-if="study.userGoals.length" class="user-goals">
           <li v-for="g in study.userGoals" :key="g" class="user-goal">{{ g }}</li>
         </ol>
@@ -205,6 +209,11 @@ onBeforeUnmount(function teardown() {
 .intro-heading {
   font-size: 2rem;
   margin-bottom: 14px;
+}
+
+.intro-subheading {
+  font-size: 1.4rem;
+  margin: 28px 0 10px;
 }
 
 .intro-text {

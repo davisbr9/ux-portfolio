@@ -22,6 +22,13 @@ const projects = [ikea, figma]
         Hi, my name is Brendan Davis. Welcome to my portfolio for IMS 413. Please click on either of the two links below
         to see some of the cool projects and assignments I worked on through the semester. Enjoy!
       </p>
+      <p class="hero-guide">
+        The portfolio is split into two halves of the semester. In the first half, my group studied IKEA's website. In
+        the second half, I was part of the design platforms group, where we looked at how students use tools like Figma.
+        Each project has a numbered timeline at the top. It's in the order I learned each method, so you can follow how
+        the research built from one step to the next. A big part of this work was collaborating with my group in class,
+        so I've tried to be clear about what I did myself and what we did together.
+      </p>
     </section>
 
     <section class="wrap work" aria-labelledby="work-heading">
@@ -82,6 +89,13 @@ const projects = [ikea, figma]
   line-height: 0.88;
   font-weight: 800;
   animation: rise 0.7s 0.08s ease both;
+}
+
+.hero-guide {
+  font-size: 1.1rem;
+  max-width: 60ch;
+  margin-top: 20px;
+  color: var(--slate);
 }
 
 .hero-intro {
