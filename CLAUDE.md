@@ -7,7 +7,7 @@ Context for Claude Code. Read this before making any change.
 Brendan Davis's UX research portfolio for IMS 413 (User Experience Research) at Miami University. It's a graded class project. The site has a home page and two project pages:
 
 - **IKEA.com**: heuristic evaluation, Forrester expert review, competitive analysis (Walmart), think-aloud usability testing with 6 participants
-- **Design Platforms (Figma)**: in-depth interviews, coding, affinity mapping, card sort, persona (Katie Rittinger), journey map
+- **Design Platforms (Figma)**: in-depth interviews, coding, affinity mapping, persona (Katie Rittinger), journey map, card sort, content strategy (UCLA content audit), design persona (Figma Fred)
 
 Live site: https://davisbr9.github.io/ux-portfolio/
 
@@ -39,7 +39,7 @@ Live site: https://davisbr9.github.io/ux-portfolio/
 
 Each step in the data files has `id`, `title`, `method`, and a `blocks` array. Block types handled in `StepBlocks.vue`:
 
-`p`, `image`, `pair`, `heuristics`, `forrester`, `findings`, `compare`, `codes`, `themes`, `stats`, `sensors`, `codeExample`
+`p`, `image`, `pair`, `slides`, `heuristics`, `forrester`, `findings`, `compare`, `codes`, `themes`, `stats`, `sensors`, `codeExample`, `recs`, `copy`
 
 To add a new kind of content, add a block type to `StepBlocks.vue` and style it there. Don't hardcode copy into components.
 
@@ -81,7 +81,7 @@ Everything is written as Brendan, a college finance student reflecting on his ow
 - Never change a participant quote's wording.
 - Credit quotes to "Senior, ETBD major" or "Interview participant." Never use a real name.
 - If something needs info only Brendan has, don't guess. Leave the current text, and list what you need in your final summary.
-- Brendan's final assignments: Norman analysis, heuristic evaluation, think-aloud protocol, usability scenarios, competitive analysis prep and expert review, session video, human behavior research approach (biosensors), interview guide, Taylor Swift coding practice, IDI transcript coding, persona backgrounds, card sort screenshot, IDI presentation. There was **no** empathy map, tree test, first-click test, or content strategy evaluation. Don't add sections for those.
+- Brendan's final assignments: Norman analysis, heuristic evaluation, think-aloud protocol, usability scenarios, competitive analysis prep and expert review, session video, human behavior research approach (biosensors), interview guide, Taylor Swift coding practice, IDI transcript coding, persona backgrounds, card sort screenshot, IDI presentation, content strategy (UCLA content audit), design persona. There was **no** empathy map, tree test, or first-click test. Don't add sections for those.
 
 ## Before you say you're done
 

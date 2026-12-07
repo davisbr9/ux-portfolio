@@ -2,6 +2,7 @@
 import Shot from './Shot.vue'
 import HeuristicExplorer from './HeuristicExplorer.vue'
 import ForresterTable from './ForresterTable.vue'
+import SlideCarousel from './SlideCarousel.vue'
 
 defineProps({ blocks: { type: Array, required: true } })
 </script>
@@ -17,6 +18,18 @@ defineProps({ blocks: { type: Array, required: true } })
         <Shot v-for="item in b.items" :key="item.src" :src="item.src" :alt="item.alt" :label="item.label" />
       </div>
       <p v-if="b.caption" class="pair-caption">{{ b.caption }}</p>
+    </div>
+
+    <SlideCarousel v-else-if="b.type === 'slides'" :items="b.items" :caption="b.caption" />
+
+    <div v-else-if="b.type === 'copy'" class="copy">
+      <p class="copy-label">{{ b.label }}</p>
+      <ul class="copy-list">
+        <li v-for="c in b.items" :key="c.situation" class="copy-item">
+          <p class="copy-situation">{{ c.situation }}</p>
+          <p class="copy-text">{{ c.text }}</p>
+        </li>
+      </ul>
     </div>
 
     <HeuristicExplorer v-else-if="b.type === 'heuristics'" />
@@ -176,6 +189,50 @@ defineProps({ blocks: { type: Array, required: true } })
   max-width: 52ch;
   font-style: italic;
   box-shadow: 0 8px 16px -12px rgba(27, 42, 74, 0.5);
+}
+
+/* Example copy */
+.copy {
+  margin: 24px 0;
+  padding: 22px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+}
+
+.copy-label {
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: var(--slate);
+  margin-bottom: 4px;
+}
+
+.copy-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.copy-item {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--mist);
+}
+
+.copy-item:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.copy-situation {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.copy-text {
+  font-family: var(--display);
+  font-size: 1.15rem;
+  line-height: 1.35;
+  margin: 0;
 }
 
 /* Recommendations */
